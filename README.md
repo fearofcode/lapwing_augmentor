@@ -1,4 +1,10 @@
 # lapwing_augmentor
+
+> [!IMPORTANT]
+> This project has been superseded by [`stoin-dict-augment`](https://github.com/fearofcode/stoin/tree/main/cmd/stoin-dict-augment).
+> Use it for dictionary augmentation. It recognizes different spellings of the same steno chord
+> and lets you choose a preferred dictionary to resolve conflicting translations.
+
 Augment the <a href="https://raw.githubusercontent.com/aerickt/plover-lapwing-aio/main/plover_lapwing/dictionaries/lapwing-base.json">Lapwing dictionary</a> with alternatives for vowels and a few other cases.
 
 Warning: please note that this is an initial experiment and should only be used with caution if you do not mind having potentially invalid strokes in your dictionary. It will also generate dozens of questionable/debatable outlines for words like `possibilities`. Don't run this if you don't like the idea of that happening.
